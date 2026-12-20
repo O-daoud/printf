@@ -6,7 +6,7 @@
 /*   By: odaoud <odaoud@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 13:09:59 by odaoud            #+#    #+#             */
-/*   Updated: 2026/10/14 14:47:19 by odaoud           ###   ########.fr       */
+/*   Updated: 2026/12/02 19:19:27 by odaoud           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,6 +23,6 @@ int	ft_putptr(void *ptr)
 		return (count);
 	}
 	count += write(1, "0x", 2);
-	count += ft_putnbr_bs((unsigned long long)ptr, "0123456789abcdef");
+	count += ft_putnbr_bs((unsigned long)ptr, "0123456789abcdef");
 	return (count);
 }

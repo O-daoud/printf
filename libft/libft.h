@@ -6,7 +6,7 @@
 /*   By: odaoud <odaoud@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/02 19:00:00 by osama             #+#    #+#             */
-/*   Updated: 2026/10/14 13:56:40 by odaoud           ###   ########.fr       */
+/*   Updated: 2026/12/02 21:16:26 by odaoud           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,8 +51,8 @@ char			**ft_split(char const *s, char c);
 char			*ft_strmapi(char const *s, char (*f)(unsigned int, char));
 void			ft_striteri(char *s, void (*f)(unsigned int, char*));
 
-// Conversion 
-int				ft_atoi(const char *nptr);
+// Conversion
+int				ft_atoi(char *nptr, int *index);
 char			*ft_itoa(int n);
 
 // File descriptor

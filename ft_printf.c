@@ -6,7 +6,7 @@
 /*   By: odaoud <odaoud@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 13:49:01 by odaoud            #+#    #+#             */
-/*   Updated: 2026/10/15 22:05:27 by odaoud           ###   ########.fr       */
+/*   Updated: 2026/12/02 21:17:01 by odaoud           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,6 @@ static int	white_space(const char *str, int i, int *count)
 	}
 	return (i);
 }
-
 
 void	invalid_specifier(int *flag, char ch, int *count)
 {

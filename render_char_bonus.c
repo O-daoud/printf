@@ -1,39 +1,32 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   printf_utils.c                                     :+:      :+:    :+:   */
+/*   render_char_bonus.c                                :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: odaoud <odaoud@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/06 00:00:42 by odaoud            #+#    #+#             */
-/*   Updated: 2026/11/06 00:00:42 by odaoud           ###   ########.fr       */
+/*   Created: 2026/12/02 21:20:00 by odaoud            #+#    #+#             */
+/*   Updated: 2026/12/02 21:37:32 by odaoud           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-char	in(const char *big, const char little)
+#include "ft_printf_bonus.h"
+
+void	print_char(t_data *data, char ch)
 {
-	unsigned int	i;
-
-	i = 0;
-	if (little == '\0' || big)
-	        return (-1);
-	while (big[i])
+	if (data->format.width > 1)
 	{
-		if (big[i] == little)
-			return (1);
+		if (data->format.minus)
+		{
+			putnchar_in_buf(data, 1, ch);
+			putnchar_in_buf(data, data->format.width - 1, ' ');
+		}
+		else
+		{
+			putnchar_in_buf(data, data->format.width - 1, ' ');
+			putnchar_in_buf(data, 1, ch);
+		}
 	}
-	return (-1);
-}
-
-int	atoi(char *nptr, int *index)
-{
-	int	result;
-
-	result = 0;
-	while (nptr[*index] >= '0' && nptr[*index] <= '9')
-	{
-		result = (result * 10) + (nptr[*index++] - '0');
-		index++;
-	}
-	return (result);
+	else
+		putnchar_in_buf(data, 1, ch);
 }

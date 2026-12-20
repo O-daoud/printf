@@ -6,15 +6,15 @@
 /*   By: odaoud <odaoud@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/08 19:42:06 by odaoud            #+#    #+#             */
-/*   Updated: 2026/10/14 14:47:11 by odaoud           ###   ########.fr       */
+/*   Updated: 2026/12/02 19:20:08 by odaoud           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-int	ft_putnbr_bs(unsigned int nbr, char *base)
+unsigned long	ft_putnbr_bs(unsigned long nbr, char *base)
 {
-	unsigned int	nb;
+	unsigned long	nb;
 	int				count;
 	unsigned int	base_len;
 

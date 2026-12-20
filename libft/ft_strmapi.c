@@ -6,15 +6,15 @@
 /*   By: odaoud <odaoud@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/30 19:40:40 by odaoud            #+#    #+#             */
-/*   Updated: 2026/10/04 20:48:47 by odaoud           ###   ########.fr       */
+/*   Updated: 2026/12/02 20:59:12 by odaoud           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char* ft_strmapi(char const* s, char (*f)(unsigned int, char))
+char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
-	char* s1;
+	char			*s1;
 	int				i;
 	unsigned int	len;
 

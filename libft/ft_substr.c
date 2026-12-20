@@ -6,15 +6,15 @@
 /*   By: odaoud <odaoud@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/26 19:16:15 by odaoud            #+#    #+#             */
-/*   Updated: 2026/09/27 13:18:02 by odaoud           ###   ########.fr       */
+/*   Updated: 2026/12/02 20:58:57 by odaoud           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char* ft_substr(char const* s, unsigned int start, size_t len)
+char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
-	char* sub;
+	char	*sub;
 	size_t	j;
 	size_t	s_len;
 
@@ -25,7 +25,7 @@ char* ft_substr(char const* s, unsigned int start, size_t len)
 		return (ft_strdup(""));
 	if (len > s_len - start)
 		len = s_len - start;
-	sub = (char*)malloc((len + 1) * sizeof(char));
+	sub = (char *)malloc((len + 1) * sizeof(char));
 	if (!sub)
 		return (NULL);
 	j = 0;
